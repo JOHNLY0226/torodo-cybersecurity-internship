@@ -1,0 +1,3 @@
+# Recommended DNS blocklist for Ghatpath Coach Lines (Nov 16-22, 2026)
+cloudsync-backup.example
+jobsbatmya360.example

@@ -1,0 +1,11 @@
+finding_id,hypothesis,verdict,hostname,domain,first_seen_ist,last_seen_ist,query_count,key_metric,evidence
+H-01,H3,malicious,HQ-SRV-RPT01,cloudsync-backup.example,2026-11-20 19:41:41,2026-11-20 21:05:17,1063,max_label_len=56,High-volume TXT queries with long high-entropy subdomains indicate probable DNS tunnelling/exfiltration.
+H-02,H2,malicious,HQ-LT-OPE05,jobsbatmya360.example,2026-11-19 00:02:00,2026-11-19 23:57:00,13799,nx_names_per_burst=47,Burst of 47 unique NXDOMAIN names on 2026-11-19 followed by resolving jobsbatmya360.example.
+H-03,H2,malicious,HQ-LT-ACC07,jobsbatmya360.example,2026-11-21 00:05:00,2026-11-21 23:59:00,8831,nx_names_per_burst=27,Burst of 27 unique NXDOMAIN names on 2026-11-21 followed by resolving jobsbatmya360.example.
+H-04,H2,malicious,HQ-LT-ACC07,jobsbatmya360.example,2026-11-18 00:00:00,2026-11-18 23:59:00,12761,nx_names_per_burst=23,Burst of 23 unique NXDOMAIN names on 2026-11-18 followed by resolving jobsbatmya360.example.
+H-05,H1,needs_follow_up,HQ-LT-ACC07,gaonportal.example,2026-11-16 01:16:00,2026-11-22 17:08:00,1594,median_gap_s=54.1,Repeated queries across multiple hours with median interval 54.1s suggest possible beaconing.
+H-06,H1,needs_follow_up,HQ-LT-ACC07,hoteltools.example,2026-11-16 02:04:00,2026-11-22 17:14:00,1085,median_gap_s=81.7,Repeated queries across multiple hours with median interval 81.7s suggest possible beaconing.
+H-07,H1,benign,ALL,ghatpath.example,2026-11-16 00:31:00,2026-11-22 17:35:00,11509,false_positive_rate=0,Scheduled internal health/sync checks across hosts show steady intervals without exfiltration indicators.
+H-08,H2,benign,*-KSK-01,gcl.internal,2026-11-16 18:30:00,2026-11-22 18:29:00,14531,false_positive_rate=0,Transient NXDOMAIN lookups during kiosk/service discovery resolve cleanly to internal names.
+H-09,H3,benign,ALL,fastcdn.example,2026-11-16 01:16:00,2026-11-22 17:35:00,14200,false_positive_rate=0,Legitimate CDN/update queries generate elevated volume without anomalous TXT tunneling payloads.
+H-10,H4,benign,HQ-CC-03,hoteltools.example,2026-11-16 02:04:00,2026-11-22 17:14:00,1085,false_positive_rate=0,Role-specific tool queries concentrated on a single workstation match normal operations.
