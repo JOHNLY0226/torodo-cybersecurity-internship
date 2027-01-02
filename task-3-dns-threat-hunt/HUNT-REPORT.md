@@ -5,17 +5,14 @@ Hunt of Nov 16–22, 2026 DNS logs (120,606 unique records) confirmed H2 DGA bur
 
 ## Hypotheses
 - **H1 (Beaconing):** Reviewed after filtering `known_services.csv`; see `findings.csv`.
-- **H2 (DGA):** Confirmed on `HQ-LT-OPE05` (Nov 19) and `HQ-LT-ACC07` (Nov 20–21).
+- **H2 (DGA):** Confirmed on `HQ-LT-OPE05` (Nov 19) and `HQ-LT-ACC07` (Nov 18 and Nov 21).
 - **H3 (DNS Tunnelling):** Confirmed on `HQ-SRV-RPT01` via `cloudsync-backup.example` (1,063 queries, mostly TXT).
 - **H4 (Rare/New Domains):** Needs follow-up on single-host domains seen on `HQ-LT-ACC07`.
 
 ## Timeline (IST)
-- : active during flagged window in Nov 16–22, 2026.
 - `HQ-SRV-RPT01`: 2026-11-20 19:41:41 to 21:05:17 IST (`cloudsync-backup.example`)
 - `HQ-LT-OPE05`: 2026-11-19 IST (DGA burst, matches ISP notice)
-- `HQ-LT-ACC07`: 2026-11-18, 2026-11-20, 2026-11-21 IST (DGA bursts)
-
-
+- `HQ-LT-ACC07`: 2026-11-18 and 2026-11-21 IST (DGA bursts)
 
 ## Data Exfiltration
 `HQ-SRV-RPT01` queried `cloudsync-backup.example` 1,063 times (1,062 TXT, max label length 56), indicating likely staged/encoded data transfer; inspect full decoded content offline per rules.
