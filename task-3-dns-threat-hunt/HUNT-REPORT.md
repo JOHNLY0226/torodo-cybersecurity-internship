@@ -11,6 +11,11 @@ Hunt of Nov 16–22, 2026 DNS logs (120,606 unique records) confirmed H2 DGA bur
 
 ## Timeline (IST)
 - : active during flagged window in Nov 16–22, 2026.
+- `HQ-SRV-RPT01`: 2026-11-20 19:41:41 to 21:05:17 IST (`cloudsync-backup.example`)
+- `HQ-LT-OPE05`: 2026-11-19 IST (DGA burst, matches ISP notice)
+- `HQ-LT-ACC07`: 2026-11-18, 2026-11-20, 2026-11-21 IST (DGA bursts)
+
+
 
 ## Data Exfiltration
 `HQ-SRV-RPT01` queried `cloudsync-backup.example` 1,063 times (1,062 TXT, max label length 56), indicating likely staged/encoded data transfer; inspect full decoded content offline per rules.
